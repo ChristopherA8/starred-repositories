@@ -96,6 +96,9 @@
 
 ## C++ 
 
+- [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
+- [git9976/iBolo64](https://github.com/git9976/iBolo64) - Run iOS on Windows without a virtual machine
+- [MachLiberation/Ammonia](https://github.com/MachLiberation/Ammonia) - macos tweak system (updated)
 - [unixzii/Champagne](https://github.com/unixzii/Champagne) - Run applications from Mac OS X 10.6 Snow Leopard on anywhere.
 - [agauniyal/rang](https://github.com/agauniyal/rang) - A Minimal, Header only Modern c++ library for terminal goodies 💄✨
 - [horsicq/XMachOViewer](https://github.com/horsicq/XMachOViewer) - XMachOViewer is a Mach-O viewer for Windows, Linux and MacOS
@@ -249,6 +252,8 @@
 
 ## Objective-C 
 
+- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) - 
+- [unixzii/SimRun](https://github.com/unixzii/SimRun) - Run iOS Simulator apps directly on your Mac.
 - [CoreBedtime/playground](https://github.com/CoreBedtime/playground) - arm64 macos tweak injector
 - [Nokia-guy123/RWFileManager](https://github.com/Nokia-guy123/RWFileManager) - Dylib injected file manager for iOS apps
 - [EthanArbuckle/simforge](https://github.com/EthanArbuckle/simforge) - Run (decrypted) iOS Apps on iOS Simulators
@@ -480,6 +485,7 @@
 
 ## TypeScript 
 
+- [pithings/unkernel](https://github.com/pithings/unkernel) - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 - [ikicic/zet](https://github.com/ikicic/zet) - ZET live map
 - [getumbrel/umbrel](https://github.com/getumbrel/umbrel) - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store.
 - [MinecraftJS/rcon](https://github.com/MinecraftJS/rcon) - RCON Minecraft client written in TypeScript
