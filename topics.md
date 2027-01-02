@@ -315,7 +315,7 @@
 
 ## emulator 
 
-- [git9976/iBolo64](https://github.com/git9976/iBolo64) - Run iOS on Windows without a virtual machine
+- [git9976/iBolo64](https://github.com/git9976/iBolo64) - Run iOS apps on Windows without a virtual machine
 - [danijelLoc/Chip8iEmulationCore](https://github.com/danijelLoc/Chip8iEmulationCore) - Chip8 Emulation Core Swift Package
 - [TrungNguyen1909/qemu-t8030](https://github.com/TrungNguyen1909/qemu-t8030) - iPhone 11 emulated on QEMU
 - [CE-Programming/CEmu](https://github.com/CE-Programming/CEmu) - Third-party TI-84 Plus CE / TI-83 Premium CE emulator, focused on developer features
@@ -422,7 +422,7 @@
 ## ios 
 
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
-- [git9976/iBolo64](https://github.com/git9976/iBolo64) - Run iOS on Windows without a virtual machine
+- [git9976/iBolo64](https://github.com/git9976/iBolo64) - Run iOS apps on Windows without a virtual machine
 - [majd/ipatool](https://github.com/majd/ipatool) - Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.
 - [indragiek/InAppViewDebugger](https://github.com/indragiek/InAppViewDebugger) - A UIView debugger (like Reveal or Xcode) that can be embedded in an app for on-device view debugging
 - [sensepost/objection](https://github.com/sensepost/objection) - 📱 objection - runtime mobile exploration
@@ -1076,7 +1076,7 @@
 
 ## windows 
 
-- [git9976/iBolo64](https://github.com/git9976/iBolo64) - Run iOS on Windows without a virtual machine
+- [git9976/iBolo64](https://github.com/git9976/iBolo64) - Run iOS apps on Windows without a virtual machine
 - [SwiftTUI/swift-tui](https://github.com/SwiftTUI/swift-tui) - SwiftUI semantics, drawn in terminal cells — macOS/Linux/Windows/WASI
 - [ciderapp/Apple-Music-Electron](https://github.com/ciderapp/Apple-Music-Electron) - Apple Music Electron is now deprecated. See our new project Cider https://github.com/ciderapp/Cider
 - [theos/theos](https://github.com/theos/theos) - A cross-platform suite of tools for building and deploying software for iOS and other platforms.
