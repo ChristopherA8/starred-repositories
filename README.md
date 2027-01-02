@@ -97,7 +97,7 @@
 ## C++ 
 
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
-- [git9976/iBolo64](https://github.com/git9976/iBolo64) - Run iOS on Windows without a virtual machine
+- [git9976/iBolo64](https://github.com/git9976/iBolo64) - Run iOS apps on Windows without a virtual machine
 - [MachLiberation/Ammonia](https://github.com/MachLiberation/Ammonia) - macos tweak system (updated)
 - [unixzii/Champagne](https://github.com/unixzii/Champagne) - Run applications from Mac OS X 10.6 Snow Leopard on anywhere.
 - [agauniyal/rang](https://github.com/agauniyal/rang) - A Minimal, Header only Modern c++ library for terminal goodies 💄✨
